@@ -1,1 +1,0 @@
-[Introduction](https://github.com/OmarFloresE/HomeNetSecUpgrade/wiki/Home-(Introduction))
