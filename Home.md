@@ -1,1 +1,1 @@
-Welcome to the HomeNetSecUpgrade wiki!
+Thank you for exploring this Wiki! Your thoughts and contributions are always welcome, so please feel free to reach out with any feedback or suggestions. Together, we can continue to enhance our understanding and implementation of home network security and privacy. Let’s keep learning and sharing in this journey towards a safer online experience!
